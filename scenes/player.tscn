@@ -1,7 +1,8 @@
-[gd_scene load_steps=40 format=3 uid="uid://bewmxqc3w51kq"]
+[gd_scene load_steps=43 format=3 uid="uid://bewmxqc3w51kq"]
 
 [ext_resource type="Script" uid="uid://dr5oxf7afpe17" path="res://scenes/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://cdppttej8vpxl" path="res://assets/sample(idle&walk)/idle.png" id="2_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://bpsdpl5mwfiuo" path="res://assets/sample(idle&walk)/from idle.png" id="3_dqkch"]
 [ext_resource type="Texture2D" uid="uid://mrlixsbs06gu" path="res://assets/sample(idle&walk)/walk.png" id="3_qhqgy"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onrkg"]
@@ -47,6 +48,14 @@ region = Rect2(368, 0, 46, 55)
 [sub_resource type="AtlasTexture" id="AtlasTexture_jc3p3"]
 atlas = ExtResource("2_qhqgy")
 region = Rect2(414, 0, 46, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hax0n"]
+atlas = ExtResource("3_dqkch")
+region = Rect2(0, 0, 45, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t4otl"]
+atlas = ExtResource("3_dqkch")
+region = Rect2(45, 0, 45, 58)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qhqgy"]
 atlas = ExtResource("3_qhqgy")
@@ -183,6 +192,17 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_hax0n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t4otl")
+}],
+"loop": true,
+"name": &"idle2",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_qhqgy")
 }, {
 "duration": 1.0,
@@ -277,4 +297,5 @@ texture_filter = 1
 position = Vector2(160, 91.000015)
 scale = Vector2(0.740532, 0.6371749)
 sprite_frames = SubResource("SpriteFrames_sweqy")
-animation = &"idle"
+animation = &"idle2"
+frame_progress = 0.45532846
